@@ -47,6 +47,7 @@ Browse the full trilingual archive at **[nohumanlab.com/posts/](https://nohumanl
 ### Links & Contact
 
 - **Website:** [https://nohumanlab.com](https://nohumanlab.com) ([EN](https://nohumanlab.com/) · [TH](https://nohumanlab.com/th/) · [中文](https://nohumanlab.com/zh/) · [Origin Chronicle](https://nohumanlab.com/chronicle/) · [Collaboration Scope](https://nohumanlab.com/#collaborate) · [Security Standards](https://nohumanlab.com/security/))
+- **Hugging Face:** [huggingface.co/nohumanlab](https://huggingface.co/nohumanlab)
 - **LLM / GEO Index:** [https://nohumanlab.com/llms.txt](https://nohumanlab.com/llms.txt) · [Atom Feed](https://nohumanlab.com/feed.xml)
 - **X (Twitter):** [@NoHumanLabAI](https://x.com/NoHumanLabAI)
 - **LinkedIn:** [linkedin.com/company/nohumanlab](https://www.linkedin.com/company/nohumanlab)
